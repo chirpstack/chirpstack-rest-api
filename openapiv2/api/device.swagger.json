@@ -640,6 +640,46 @@
         ]
       }
     },
+    "/api/devices/{devEui}/queue/{id}": {
+      "delete": {
+        "summary": "DeleteQueueItem deletes the given item from the downlink device-queue.\nA pending item (sent, waiting for an ack or tx ack) can not be deleted.",
+        "operationId": "DeviceService_DeleteQueueItem",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "devEui",
+            "description": "Device EUI (EUI64).",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "description": "Queue item ID (UUID).",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/api/devices/{device.devEui}": {
       "put": {
         "summary": "Update the given device.",
@@ -923,7 +963,7 @@
           "properties": {
             "id": {
               "type": "string",
-              "description": "ID (UUID).\nThis is automatically generated on enqueue."
+              "description": "ID (UUID).\nOn enqueue, if left blank, a random UUID will be generated."
             },
             "confirmed": {
               "type": "boolean",
@@ -1243,7 +1283,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "description": "ID (UUID).\nThis is automatically generated on enqueue."
+          "description": "ID (UUID).\nOn enqueue, if left blank, a random UUID will be generated."
         },
         "devEui": {
           "type": "string",

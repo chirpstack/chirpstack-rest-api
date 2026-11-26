@@ -610,41 +610,40 @@ type DeviceProfile struct {
 	// BucketSize TOKEN = _reload_rate x _bucket_size
 	//
 	// Valid values (0 - 3):
-	//
-	//	0 = 1
-	//	1 = 2
-	//	2 = 4
-	//	3 = 12
+	//   0 = 1
+	//   1 = 2
+	//   2 = 4
+	//   3 = 12
 	RelayEdUplinkLimitBucketSize uint32 `protobuf:"varint,42,opt,name=relay_ed_uplink_limit_bucket_size,json=relayEdUplinkLimitBucketSize,proto3" json:"relay_ed_uplink_limit_bucket_size,omitempty"`
 	// Relay end-device uplink limit reload rate.
 	//
 	// Valid values:
-	//   - 0 - 62 = X tokens every hour
-	//   - 63     = no limitation
+	//   * 0 - 62 = X tokens every hour
+	//   * 63     = no limitation
 	RelayEdUplinkLimitReloadRate uint32 `protobuf:"varint,43,opt,name=relay_ed_uplink_limit_reload_rate,json=relayEdUplinkLimitReloadRate,proto3" json:"relay_ed_uplink_limit_reload_rate,omitempty"`
 	// Relay join-request limit reload rate.
 	//
 	// Valid values:
-	//   - 0 - 126 = X tokens every hour
-	//   - 127     = no limitation
+	//   * 0 - 126 = X tokens every hour
+	//   * 127     = no limitation
 	RelayJoinReqLimitReloadRate uint32 `protobuf:"varint,44,opt,name=relay_join_req_limit_reload_rate,json=relayJoinReqLimitReloadRate,proto3" json:"relay_join_req_limit_reload_rate,omitempty"`
 	// Relay notify limit reload rate.
 	//
 	// Valid values:
-	//   - 0 - 126 = X tokens every hour
-	//   - 127     = no limitation
+	//   * 0 - 126 = X tokens every hour
+	//   * 127     = no limitation
 	RelayNotifyLimitReloadRate uint32 `protobuf:"varint,45,opt,name=relay_notify_limit_reload_rate,json=relayNotifyLimitReloadRate,proto3" json:"relay_notify_limit_reload_rate,omitempty"`
 	// Relay global uplink limit reload rate.
 	//
 	// Valid values:
-	//   - 0 - 126 = X tokens every hour
-	//   - 127     = no limitation
+	//   * 0 - 126 = X tokens every hour
+	//   * 127     = no limitation
 	RelayGlobalUplinkLimitReloadRate uint32 `protobuf:"varint,46,opt,name=relay_global_uplink_limit_reload_rate,json=relayGlobalUplinkLimitReloadRate,proto3" json:"relay_global_uplink_limit_reload_rate,omitempty"`
 	// Relay overall limit reload rate.
 	//
 	// Valid values:
-	//   - 0 - 126 = X tokens every hour
-	//   - 127     = no limitation
+	//   * 0 - 126 = X tokens every hour
+	//   * 127     = no limitation
 	RelayOverallLimitReloadRate uint32 `protobuf:"varint,47,opt,name=relay_overall_limit_reload_rate,json=relayOverallLimitReloadRate,proto3" json:"relay_overall_limit_reload_rate,omitempty"`
 	// Relay join-request limit bucket size.
 	//
@@ -653,11 +652,10 @@ type DeviceProfile struct {
 	// BucketSize TOKEN = _reload_rate x _bucket_size
 	//
 	// Valid values (0 - 3):
-	//
-	//	0 = 1
-	//	1 = 2
-	//	2 = 4
-	//	3 = 12
+	//   0 = 1
+	//   1 = 2
+	//   2 = 4
+	//   3 = 12
 	RelayJoinReqLimitBucketSize uint32 `protobuf:"varint,48,opt,name=relay_join_req_limit_bucket_size,json=relayJoinReqLimitBucketSize,proto3" json:"relay_join_req_limit_bucket_size,omitempty"`
 	// Relay notify limit bucket size.
 	//
@@ -666,11 +664,10 @@ type DeviceProfile struct {
 	// BucketSize TOKEN = _reload_rate x _bucket_size
 	//
 	// Valid values (0 - 3):
-	//
-	//	0 = 1
-	//	1 = 2
-	//	2 = 4
-	//	3 = 12
+	//   0 = 1
+	//   1 = 2
+	//   2 = 4
+	//   3 = 12
 	RelayNotifyLimitBucketSize uint32 `protobuf:"varint,49,opt,name=relay_notify_limit_bucket_size,json=relayNotifyLimitBucketSize,proto3" json:"relay_notify_limit_bucket_size,omitempty"`
 	// Relay globak uplink limit bucket size.
 	//
@@ -679,11 +676,10 @@ type DeviceProfile struct {
 	// BucketSize TOKEN = _reload_rate x _bucket_size
 	//
 	// Valid values (0 - 3):
-	//
-	//	0 = 1
-	//	1 = 2
-	//	2 = 4
-	//	3 = 12
+	//   0 = 1
+	//   1 = 2
+	//   2 = 4
+	//   3 = 12
 	RelayGlobalUplinkLimitBucketSize uint32 `protobuf:"varint,50,opt,name=relay_global_uplink_limit_bucket_size,json=relayGlobalUplinkLimitBucketSize,proto3" json:"relay_global_uplink_limit_bucket_size,omitempty"`
 	// Relay overall limit bucket size.
 	//
@@ -692,11 +688,10 @@ type DeviceProfile struct {
 	// BucketSize TOKEN = _reload_rate x _bucket_size
 	//
 	// Valid values (0 - 3):
-	//
-	//	0 = 1
-	//	1 = 2
-	//	2 = 4
-	//	3 = 12
+	//   0 = 1
+	//   1 = 2
+	//   2 = 4
+	//   3 = 12
 	RelayOverallLimitBucketSize uint32 `protobuf:"varint,51,opt,name=relay_overall_limit_bucket_size,json=relayOverallLimitBucketSize,proto3" json:"relay_overall_limit_bucket_size,omitempty"`
 	// Allow roaming.
 	//

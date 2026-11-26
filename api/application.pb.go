@@ -3425,12 +3425,10 @@ type IftttIntegration struct {
 	// Values.
 	// Up to 2 values can be forwarded to IFTTT. These values must map to the
 	// decoded payload keys. For example:
-	//
-	//	{
-	//	  "batteryLevel": 75.3,
-	//	  "buttons": [{"pressed": false}, {"pressed": true}]
-	//	}
-	//
+	// {
+	//   "batteryLevel": 75.3,
+	//   "buttons": [{"pressed": false}, {"pressed": true}]
+	// }
 	// You would specify the following fields:
 	// uplink_values = ["batteryLevel", "buttons_0_pressed"]
 	//

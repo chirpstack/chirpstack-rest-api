@@ -302,6 +302,8 @@ github.com/chirpstack/chirpstack/api/go/v4 v4.19.0 h1:43f7k1gcML3ABN8a8fsObGMF2/
 github.com/chirpstack/chirpstack/api/go/v4 v4.19.0/go.mod h1:V7+3YnVEN0AgYaoVhrfzKhcvhcp4FzzvdGplAW8Nk+Y=
 github.com/chirpstack/chirpstack/api/go/v4 v4.20.0 h1:5u45by0UrZXdR8kaio31DRFYqERkqOFvh820p0N4VdQ=
 github.com/chirpstack/chirpstack/api/go/v4 v4.20.0/go.mod h1:i0yb46cqhbcP1TNhEuaPwj8xgoNoYHrp0Z7DcWzN0cM=
+github.com/chirpstack/chirpstack/api/go/v4 v4.20.2 h1:4UeUCcDy/EJJDkpGlSykdHYMsh2q4af6/AfOzchQKjE=
+github.com/chirpstack/chirpstack/api/go/v4 v4.20.2/go.mod h1:i0yb46cqhbcP1TNhEuaPwj8xgoNoYHrp0Z7DcWzN0cM=
 github.com/chrismellard/docker-credential-acr-env v0.0.0-20230304212654-82a0ddb27589 h1:krfRl01rzPzxSxyLyrChD+U+MzsBXbm0OwYYB67uF+4=
 github.com/chrismellard/docker-credential-acr-env v0.0.0-20230304212654-82a0ddb27589/go.mod h1:OuDyvmLnMCwa2ep4Jkm6nyA0ocJuZlGyk2gGseVzERM=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
